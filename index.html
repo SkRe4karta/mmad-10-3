@@ -1,3 +1,26 @@
+<style id="readable-layout">
+body{background:#f5f7f6;color:#193436;font:16px/1.55 Arial,sans-serif}
+main{width:min(1120px,94%);margin:0 auto}
+section,article,.card,.panel{min-width:0;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 10px;line-height:1.4;vertical-align:top}
+th{white-space:normal}
+canvas,svg{max-width:100%;height:auto}
+input,select,button{font:inherit}
+@media(max-width:760px){
+ body{font-size:15px}
+ main{width:calc(100% - 28px)}
+ nav{gap:10px;padding:12px 0}
+ .hero{grid-template-columns:1fr;padding:26px 0 30px}
+ h1{font-size:clamp(28px,8vw,40px)}
+ h2{font-size:22px}
+ .grid,.cards,.metrics{grid-template-columns:1fr!important}
+ .flex{align-items:flex-start}
+ article{padding:16px}
+ table{display:block;overflow-x:auto;white-space:nowrap}
+ td:first-child,th:first-child{white-space:normal}
+}
+</style>
 <!doctype html><html lang="ru"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Прокат • Модель 10.3</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#132f32;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:#102e32;color:white}main,nav,.hero{width:min(1160px,93%);margin:auto}nav,.flex{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}nav{padding:18px 0;border-bottom:1px solid #ffffff26}nav b{margin-right:auto;letter-spacing:1.5px}a{color:#006e65}nav a{color:white;text-decoration:none;font-size:14px}.hero{padding:42px 0 52px;display:grid;grid-template-columns:2fr 1fr;align-items:center;gap:16px}.hero p{color:#c3d6d5;max-width:640px;margin-bottom:0}h1{font-size:clamp(30px,4vw,55px);letter-spacing:-.04em;line-height:1.06;margin:14px 0}.ey{letter-spacing:2px;color:#c7f077;font-weight:600;font-size:12px}section,article{background:white;border:1px solid #dfe6e2;border-radius:16px;padding:clamp(15px,2.4vw,29px);margin:18px 0}main{margin-top:-26px;padding-bottom:38px}h2,h3{line-height:1.2;margin:0 0 12px;letter-spacing:-.026em}h2{font-size:25px}p{margin:8px 0 16px}.hint,small{color:#506568;font-size:14px}.params,.grid,.cards{display:grid;gap:16px;grid-template-columns:1fr 1fr 1fr}.grid{grid-template-columns:1.55fr 1fr}.grid article,.cards article{margin:0;min-width:0}.cards article:first-child{background:#c9f381}.cards strong{display:block;font-size:clamp(26px,3vw,40px);letter-spacing:-1.3px}.cards{margin-bottom:18px}button,select,input{font:inherit;accent-color:#007966;max-width:100%}button,select,input[type=search]{border:1px solid #cedbd5;color:inherit;background:#f4f8f6;padding:7px 12px;border-radius:9px;cursor:pointer}button:hover,nav a:hover{color:#008776}input[type=range]{width:100%;margin:16px 0}output{float:right;color:#006c5f;font-weight:700}label{font-weight:550}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;font-size:15px;white-space:nowrap}td,th{padding:11px 12px;border-bottom:1px solid #e3ebe7}th{font-size:13px;color:#4a6364;background:#f1f5f2;position:sticky;top:0}td:first-child,th:first-child{text-align:left}tr:hover,.best{background:#e8f6d6}canvas{width:100%;height:265px;display:block;touch-action:pan-y}#raw,.ledger{max-height:380px}.note{border-left:4px solid #218075;padding:9px 16px;background:#eff7f3}#result{font-weight:600}.bar{height:13px;border-radius:6px;background:#dfe9e5;margin:6px 0 21px}.bar i{display:block;height:100%;border-radius:6px;background:#89a6a4}.bar .win{background:#007965}summary{cursor:pointer;font-weight:600;padding:7px 0}.legend{font-size:14px;color:#007869}.legend b{color:#b85422}svg{width:100%;max-height:196px}footer{font-size:14px} @media(max-width:750px){.hero,.grid,.params,.cards{grid-template-columns:1fr}.hero svg{display:none}.hero{padding-top:27px}.cards{gap:7px}.cards article{padding:11px 16px}.cards strong{display:inline-block;margin:0 14px}.cards small{display:block}nav{gap:11px}nav b{width:100%}.params{gap:3px}input[type=range]{margin:8px 0}h2{font-size:22px}canvas{height:222px}.flex{gap:6px}.cards article{font-size:14px}}
